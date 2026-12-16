@@ -1,9 +1,9 @@
 # UAS Machine Learning — K-Means, PCA + K-Means, & Q-Learning
 
-**Nama :** ..................................................
-**NIM :** ................................................**36**
-**Kelas :** Reg B / Reg C
-**RANDOM_STATE :** 36 (2 digit terakhir NIM)
+**Nama :** MUFTI DZULFIKAR BASIR
+**NIM :** 241011401736
+**Kelas :** Reg B 
+**RANDOM_STATE :** 36 
 
 Notebook: [`tugas_UAS_jawaban_36.ipynb`](tugas_UAS_jawaban_36.ipynb) — sudah dijalankan lengkap dengan output dan grafik.
 
