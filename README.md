@@ -5,7 +5,7 @@
 **Kelas :** Reg B 
 **RANDOM_STATE :** 36 
 
-Notebook: [`tugas_UAS_jawaban_36.ipynb`](tugas_UAS_jawaban_36.ipynb) — sudah dijalankan lengkap dengan output dan grafik.
+Notebook: [`tugas_UAS.ipynb`](tugas_UAS.ipynb) — sudah dijalankan lengkap dengan output dan grafik.
 
 ---
 
@@ -62,7 +62,7 @@ Inertia **23,6910 vs 23,6910** dan silhouette **0,6325 vs 0,6325** (Kopi, identi
 ```
 uas-machine-learning-<NIM>/
 ├── README.md
-├── tugas_UAS_jawaban_36.ipynb     # notebook sudah dijalankan (Run All)
+├── tugas_UAS.ipynb     # notebook sudah dijalankan (Run All)
 ├── Kopi_Data.csv
 ├── Smartphone_Data.csv
 └── Maze_Map.csv
